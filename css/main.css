@@ -1,0 +1,256 @@
+/**
+ * Applies equal padding to the bottom and top (y-axis)
+ *
+ * @param padding - the padding value to apply to the y axis
+ */
+/**
+ * Applies equal padding to the left and right (x-axis)
+ *
+ * @param padding - the padding value to apply to the x axis
+ */
+/**
+ * Applies equal margin to the bottom and top (y-axis)
+ *
+ * @param margin - the margin value to apply to the y axis
+ */
+/**
+ * Applies equal margin to the left and right (x-axis)
+ *
+ * @param margin - the margin value to apply to the x axis
+ */
+#logo {
+  height: 75px;
+  width: 75px;
+  display: inline-block;
+}
+
+.navbar {
+  padding: 0;
+}
+
+.page-header {
+  display: block;
+  font-weight: 600;
+  font-size: 2.35rem;
+  line-height: 2.5rem;
+}
+
+.page-subheader {
+  display: block;
+  font-weight: 400;
+  font-size: 1.3rem;
+  line-height: 1.75rem;
+}
+
+.resume-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+}
+.resume-wrapper > .personal-details,
+.resume-wrapper > .introduction-details,
+.resume-wrapper > .experience-details {
+  position: relative;
+  width: 100%;
+  padding-right: 0;
+  padding-left: 0;
+}
+.resume-wrapper > .personal-details,
+.resume-wrapper > .introduction-details {
+  border-bottom: 1px solid #dee2e6 !important;
+}
+@media (max-width: 767.98px) {
+  .resume-wrapper > .personal-details {
+    flex: 0 0 100%;
+    max-width: 100%;
+    order: 0;
+  }
+}
+@media (min-width: 768px) {
+  .resume-wrapper > .personal-details {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+    border-left: 1px solid #dee2e6 !important;
+    padding-left: 15px;
+  }
+}
+@media (max-width: 767.98px) {
+  .resume-wrapper > .introduction-details {
+    flex: 0 0 100%;
+    max-width: 100%;
+    order: 1;
+  }
+}
+@media (min-width: 768px) {
+  .resume-wrapper > .introduction-details {
+    flex-basis: 0;
+    flex-grow: 1;
+    max-width: 100%;
+    padding-right: 15px;
+  }
+}
+@media (max-width: 767.98px) {
+  .resume-wrapper > .experience-details {
+    flex: 0 0 100%;
+    max-width: 100%;
+    order: 2;
+  }
+}
+.resume-wrapper .section-header {
+  border-bottom: 1px solid #dee2e6 !important;
+  padding-bottom: 0.25rem;
+  margin-top: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+  display: block;
+  margin-bottom: 0;
+}
+.resume-wrapper .experience-block:not(:last-child) {
+  border-bottom: 1px solid #dee2e6 !important;
+}
+.resume-wrapper .experience-block + .resume-wrapper .experience-block {
+  margin-top: 1.5rem;
+}
+.resume-wrapper .experience-block .experience-section {
+  display: flex;
+  flex-wrap: wrap;
+}
+.resume-wrapper .experience-block .experience-section:not(:last-child) {
+  border-bottom: 1px solid #dee2e6 !important;
+}
+.resume-wrapper .experience-block .experience-section > .experience-timeframe {
+  font-style: italic;
+}
+.resume-wrapper .experience-block .experience-section > .experience-timeframe,
+.resume-wrapper .experience-block .experience-section > .experience-detail,
+.resume-wrapper .experience-block .experience-section > .experience-title,
+.resume-wrapper .experience-block .experience-section > .experience-place {
+  position: relative;
+  width: 100%;
+  padding-right: 0;
+  padding-left: 0;
+}
+.resume-wrapper .experience-block .experience-section > .experience-detail {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.resume-wrapper .experience-block .experience-section > .experience-detail:not(:only-child) {
+  border-top: 1px solid #dee2e6 !important;
+}
+.resume-wrapper .experience-block .experience-section > .experience-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding-top: 0.5rem;
+}
+.resume-wrapper .experience-block .experience-section > .experience-detail,
+.resume-wrapper .experience-block .experience-section > .experience-title {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+@media (min-width: 768px) {
+  .resume-wrapper .experience-block .experience-section > .experience-place,
+  .resume-wrapper .experience-block .experience-section > .experience-timeframe {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+  }
+  .resume-wrapper .experience-block .experience-section > .experience-place {
+    padding-right: 15px;
+  }
+  .resume-wrapper .experience-block .experience-section > .experience-place + .experience-timeframe {
+    border-left: 1px solid #dee2e6 !important;
+    padding-left: 15px;
+  }
+}
+@media (max-width: 767.98px) {
+  .resume-wrapper .experience-block .experience-section > .experience-place,
+  .resume-wrapper .experience-block .experience-section > .experience-timeframe {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+.resume-wrapper .info-block {
+  display: block;
+  margin-bottom: 0;
+  margin-top: 1rem;
+}
+.resume-wrapper .skill-level {
+  display: inline-block;
+  font-size: 10px;
+}
+.resume-wrapper .skill-level.some-experience {
+  color: #ffc107;
+}
+.resume-wrapper .skill-level.experienced {
+  color: #17a2b8;
+}
+.resume-wrapper .skill-level.adept {
+  color: #28a745;
+}
+.resume-wrapper .skill-section {
+  padding-bottom: 0.25rem;
+  margin-top: 1.5rem;
+}
+.resume-wrapper .skill-section:not(:last-child) {
+  border-bottom: 1px solid #dee2e6 !important;
+}
+.resume-wrapper .skill-section .skill-list {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.resume-wrapper .skill-section .skill-list .skill-item {
+  display: flex;
+  flex-direction: row;
+}
+.resume-wrapper .skill-section .skill-list .skill-item + .skill-item {
+  margin-top: 0.3333333333rem;
+}
+.resume-wrapper .skill-section .skill-list .skill-item .skill {
+  flex-basis: 0;
+  flex-grow: 1;
+  max-width: 100%;
+}
+.resume-wrapper .skill-section .skill-list .skill-item .skill-level {
+  flex: 0 0 auto;
+  width: auto;
+  max-width: none;
+}
+
+@media print {
+  #logo {
+    display: none;
+  }
+  .page-header {
+    margin-top: 15px;
+  }
+  .print-background {
+    color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .container {
+    margin: 0;
+    max-width: none;
+    width: 100%;
+  }
+  .navbar.navbar-dark {
+    background-color: inherit !important;
+  }
+  .navbar.navbar-dark .navbar-brand {
+    color: black;
+    font-weight: 900;
+  }
+  .navbar > .container {
+    justify-content: center;
+    text-align: center;
+  }
+  .print-button {
+    display: none;
+  }
+  .resume-wrapper {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
